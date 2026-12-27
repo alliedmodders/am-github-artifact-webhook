@@ -3,19 +3,19 @@ name = "github-artifact-webhook"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi>=0.162.5",
+    "fastapi>=0.168.4",
     "uvicorn[standard]>=0.54.0",
     "requests>=2.32.0",
     "symstore==0.3.5",
     "pydantic-settings[yaml]>=2.16.2",
-    "apscheduler>=3.11.3",
+    "apscheduler>=3.11.4",
     "pymysql>=1.2.4",
 ]
 
 [dependency-groups]
 dev = [
     "pre-commit>=4.7.0",
-    "ruff>=0.17.4",
+    "ruff>=0.17.8",
     "ty>=0.0.101",
 ]
 
